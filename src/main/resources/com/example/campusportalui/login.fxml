@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+
+<VBox xmlns="http://javafx.com/javafx/17"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.example.campusportalui.LoginController"
+      spacing="14"
+      alignment="CENTER"
+      styleClass="root">
+
+    <Label text="Login" styleClass="title"/>
+
+    <VBox spacing="10" styleClass="card">
+        <TextField promptText="Email" styleClass="input"/>
+        <PasswordField promptText="Password" styleClass="input"/>
+        <Button text="Login" onAction="#goLanding" styleClass="btn"/>
+    </VBox>
+
+</VBox>
