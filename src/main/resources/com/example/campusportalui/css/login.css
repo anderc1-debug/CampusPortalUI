@@ -1,0 +1,32 @@
+.root {
+    -fx-background-color: #0C1B14;
+    -fx-padding: 30;
+}
+
+.title {
+    -fx-text-fill: white;
+    -fx-font-size: 28px;
+    -fx-font-weight: bold;
+}
+
+.card {
+    -fx-padding: 20;
+    -fx-background-color: rgba(255,255,255,0.08);
+    -fx-background-radius: 14;
+    -fx-min-width: 360;
+}
+
+.input {
+    -fx-background-radius: 10;
+    -fx-background-color: rgba(255,255,255,0.12);
+    -fx-text-fill: white;
+    -fx-prompt-text-fill: rgba(255,255,255,0.7);
+}
+
+.btn {
+    -fx-background-color: #2FA36B;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 10;
+    -fx-padding: 10 18;
+}

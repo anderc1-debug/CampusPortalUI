@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+
+<StackPane xmlns="http://javafx.com/javafx/17"
+           xmlns:fx="http://javafx.com/fxml/1"
+           fx:controller="com.example.campusportalui.SplashController"
+           styleClass="root">
+
+    <VBox spacing="15" alignment="CENTER" styleClass="box">
+        <Label text="Campus Portal" styleClass="title"/>
+        <ProgressBar progress="0.7" prefWidth="320" styleClass="pb"/>
+        <Button text="Continue" onAction="#goLogin" styleClass="btn"/>
+    </VBox>
+
+</StackPane>
